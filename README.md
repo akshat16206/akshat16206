@@ -8,7 +8,7 @@
 
 ## 🧑‍💻 About Me
 
-**Student** and a **Software Engineer** specializing in backend development.  
+**Student** with a research intreset in Artificial Intelligence and  a **Software Engineer** specializing in backend development.  
 
 ---
 
