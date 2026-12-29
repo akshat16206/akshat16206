@@ -9,7 +9,6 @@
 
 - [LinkedIn](https://www.linkedin.com/in/hermits/)
 - [Twitter](https://x.com/akshat8036)
-- [Portfolio](https://hermits-portfolio.netlify.app/)
 - [Email](mailto:akshat8036@gmail.com)
 
 ---
